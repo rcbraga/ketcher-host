@@ -1,0 +1,23 @@
+{
+  "name": "ketcher-host",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "App Ketcher (Vite + ketcher-react) hospedado no GitHub Pages; conversa com a sidebar do Apps Script via postMessage.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "ketcher-core": "2.28.0",
+    "ketcher-react": "2.28.0",
+    "ketcher-standalone": "2.28.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
